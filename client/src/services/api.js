@@ -1,5 +1,4 @@
-
-const API_BASE_URL = "http://localhost:5000/api";
+const API_BASE_URL = "https://nexora-ai-backend-dpum.onrender.com/api";
 
 // Get the saved JWT token
 export const getToken = () => {

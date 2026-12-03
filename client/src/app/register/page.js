@@ -161,7 +161,7 @@ export default function RegisterPage() {
       setIsLoading(true);
 
       const response = await fetch(
-        "http://localhost:5000/api/auth/register",
+        "https://nexora-ai-backend-dpum.onrender.com/api/auth/register",
         {
           method: "POST",
           headers: {

@@ -2,7 +2,7 @@
 import { io } from "socket.io-client";
 import { getToken } from "./api";
 
-const SOCKET_URL = "http://localhost:5000";
+const SOCKET_URL = "https://nexora-ai-backend-dpum.onrender.com";
 
 export const createSocketConnection = () => {
   const token = getToken();
