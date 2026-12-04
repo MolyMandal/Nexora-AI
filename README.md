@@ -131,15 +131,7 @@ Suggested screenshots:
 | Profile & Settings | User preferences |
 | Admin Dashboard | Application analytics |
 | Shared Conversation | Public conversation sharing |
-
-Example:
-
-```markdown
-![Landing Page](docs/screenshots/landing-page.png)
-```
-
----
-
+Here all the screenshots:
 <img width="1911" height="882" alt="image" src="https://github.com/user-attachments/assets/904b2b59-6f78-45e6-97e9-c6b9ee302f73" />
 <img width="1907" height="806" alt="Screenshot 2026-12-04 035754" src="https://github.com/user-attachments/assets/19c5cdaf-fd3c-4a4b-832b-a919df7a043b" />
 <img width="1900" height="803" alt="Screenshot 2026-12-04 035807" src="https://github.com/user-attachments/assets/5cdeb8cf-f7be-47c9-80a1-f980555eebd3" />
@@ -150,5 +142,14 @@ Example:
 <img width="1915" height="905" alt="Screenshot 2026-12-04 035929" src="https://github.com/user-attachments/assets/3ab58dee-777d-4cd6-861f-67ceb18a0e39" />
 <img width="1913" height="931" alt="Screenshot 2026-12-04 035942" src="https://github.com/user-attachments/assets/430b2b10-5986-4967-b90f-56bafd82c1a7" />
 <img width="1917" height="996" alt="Screenshot 2026-12-04 035956" src="https://github.com/user-attachments/assets/95bc5aa6-e496-4027-95ee-0d808b254500" />
+
+Layout design:
+<img width="490" height="678" alt="Screenshot 2026-12-04 153329" src="https://github.com/user-attachments/assets/ad4bf540-b443-4152-9f36-a12a8876fd6e" />
+
+Improvement that I have seen while doing this project and I have Listed it:
+<img width="485" height="668" alt="Screenshot 2026-12-04 153357" src="https://github.com/user-attachments/assets/3b4273f8-2690-48f6-8bc3-035ce5699ae6" />
+<img width="483" height="657" alt="Screenshot 2026-12-04 153429" src="https://github.com/user-attachments/assets/45a7596d-917b-4da0-b520-4f3e4f357704" />
+<img width="415" height="656" alt="Screenshot 2026-12-04 153446" src="https://github.com/user-attachments/assets/23a1c931-f099-456b-b5a9-7c93ce221c48" />
+
 <img width="1917" height="996" alt="Screenshot 2026-12-04 035956" src="https://github.com/user-attachments/assets/e0e0b90a-25d1-43e9-bdf1-c352c8a728a7" />
 
