@@ -142,6 +142,7 @@ Here all the screenshots:
 <img width="1915" height="905" alt="Screenshot 2026-12-04 035929" src="https://github.com/user-attachments/assets/3ab58dee-777d-4cd6-861f-67ceb18a0e39" />
 <img width="1913" height="931" alt="Screenshot 2026-12-04 035942" src="https://github.com/user-attachments/assets/430b2b10-5986-4967-b90f-56bafd82c1a7" />
 <img width="1917" height="996" alt="Screenshot 2026-12-04 035956" src="https://github.com/user-attachments/assets/95bc5aa6-e496-4027-95ee-0d808b254500" />
+<img width="1917" height="996" alt="Screenshot 2026-12-04 035956" src="https://github.com/user-attachments/assets/e0e0b90a-25d1-43e9-bdf1-c352c8a728a7" />
 
 Layout design:
 <img width="490" height="678" alt="Screenshot 2026-12-04 153329" src="https://github.com/user-attachments/assets/ad4bf540-b443-4152-9f36-a12a8876fd6e" />
@@ -151,5 +152,5 @@ Improvement that I have seen while doing this project and I have Listed it:
 <img width="483" height="657" alt="Screenshot 2026-12-04 153429" src="https://github.com/user-attachments/assets/45a7596d-917b-4da0-b520-4f3e4f357704" />
 <img width="415" height="656" alt="Screenshot 2026-12-04 153446" src="https://github.com/user-attachments/assets/23a1c931-f099-456b-b5a9-7c93ce221c48" />
 
-<img width="1917" height="996" alt="Screenshot 2026-12-04 035956" src="https://github.com/user-attachments/assets/e0e0b90a-25d1-43e9-bdf1-c352c8a728a7" />
+
 
